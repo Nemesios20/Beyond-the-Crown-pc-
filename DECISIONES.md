@@ -20,6 +20,11 @@ Los tres se guardan como referencia ("por si acaso"); no se borran.
   Ideas: render a más resolución que 384x216 o con un SubViewport de píxeles grandes pero
   cámara y movimiento suaves (interpolación de física, `physics/common/physics_interpolation`),
   héroe con aceleración y frenado, y cámara que sigue con suavizado.
+- **Menos pixelado, pero no todo** (pedido el 2026-12-16): los **personajes se quedan en pixel art**, pero
+  las **estructuras** (casas, muros, castillos, terreno) deben verse más limpias. Cómo: dibujar el 3D a la
+  resolución real de la pantalla (no a 384x216) para que los bordes de las casas salgan lisos; usar texturas
+  de más resolución o con filtro suave en las estructuras; y dejar los personajes como dibujos de píxeles
+  (Sprite3D con filtro "nearest"). Se puede elegir objeto por objeto qué se ve pixelado y qué no.
 
 ## Otras decisiones ya tomadas
 - Motor: Godot 4.4.1. Moneda: "luntos" (cobre, plata y oro).
