@@ -1,0 +1,12 @@
+# Godot
+.godot/
+export_credentials.cfg
+# Builds
+*.apk
+*.aab
+*.exe
+*.pck
+build/
+# Llaves (nunca subirlas)
+*.keystore
+*.jks
