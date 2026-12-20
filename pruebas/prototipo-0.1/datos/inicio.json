@@ -1,0 +1,64 @@
+{
+    "despertar": {
+        "pasos": [
+            {"quien": "NARRACIÓN", "texto": "Elián sigue dormido en su cama."},
+            {"quien": "PADRE (desde otra habitación)", "texto": "¡Elián! Levántate, que ya es tarde. Además, tu mamá quiere que le busques algo."},
+            {"quien": "NARRACIÓN", "texto": "Elián se da la vuelta y sigue durmiendo."},
+            {"quien": "PADRE (entra al cuarto empujando la puerta)", "texto": "¡Pero Elián! ¿Es que no me oíste? ¿Qué te dije?"},
+            {
+                "quien": "ELIÁN",
+                "texto": "(¿Qué le dices a tu padre?)",
+                "opciones": ["«Ya iba a levantarme…»", "«Ya voy, papá. Que mamá me necesita.»"],
+                "ramas": [
+                    [
+                        {"quien": "PADRE", "texto": "¿Y por qué sigues acostado?"},
+                        {"quien": "ELIÁN", "texto": "Es que la manta pesa mucho."},
+                        {"quien": "PADRE", "texto": "Pues levántate antes de que la manta te gane."}
+                    ],
+                    [
+                        {"quien": "PADRE", "texto": "Exactamente. Entonces, ¿por qué no te paras?"}
+                    ]
+                ]
+            },
+            {"quien": "NARRACIÓN", "texto": "Elián se levanta de la cama con su ropa de dormir.", "efecto": "levantarse"}
+        ]
+    },
+    "cocina": {
+        "pasos": [
+            {"quien": "NARRACIÓN", "texto": "Elián entra a la cocina. Su madre está junto a la lumbre y su padre, sentado a la mesa, lee el periódico."},
+            {"quien": "MADRE", "texto": "Buenos días, corazón. ¿Cómo dormiste? Mira, te voy a pedir un favor: ¿me vas a buscar un franger? Es una raíz seca y picante, para la comida de hoy."},
+            {"quien": "ELIÁN", "texto": "Claro, mamá, ya voy."},
+            {"quien": "MADRE", "texto": "No, pero espérate. Tú no te vas a ir así. Ve a cambiarte."},
+            {"quien": "PADRE (sin levantar la vista del periódico)", "texto": "Dicen que en el reino del norte desapareció un pueblo entero… cosas de la guerra."},
+            {"quien": "ELIÁN", "texto": "¿Un pueblo entero?"},
+            {"quien": "PADRE", "texto": "Eso dicen. Anda, ve por lo de tu madre."},
+            {"quien": "MADRE", "texto": "La tienda de don Isidro está junto a la plaza. Si te pierdes, pregunta."}
+        ]
+    },
+    "dinero": {
+        "pasos": [
+            {"quien": "MADRE", "texto": "Pero muchacho, el dinero. Toma: 20 luntos. El frasco cuesta 15; lo que sobre es tuyo."},
+            {"quien": "NARRACIÓN", "texto": "En el marcador aparecen 20 luntos.", "efecto": "luntos", "valor": 20}
+        ]
+    },
+    "tienda": {
+        "pasos": [
+            {"quien": "NARRACIÓN", "texto": "Elián entra a la tienda de Vellambre. Es un local pequeño, con estantes de madera, tarros y telas colgadas; el mostrador está al fondo."},
+            {"quien": "ISIDRO", "texto": "Bienvenido, Elián. Dime, ¿qué necesitas?"},
+            {"quien": "NARRACIÓN", "texto": "Elián le dice que necesita un franger."},
+            {"quien": "ISIDRO", "texto": "Claro, chico. Aquí tengo este frasco con franger. Son 15 luntos."}
+        ]
+    },
+    "tras_franger": {
+        "pasos": [
+            {"quien": "NARRACIÓN", "texto": "Elián toma el frasco y da las gracias."},
+            {"quien": "ISIDRO", "texto": "¡Que aproveche! Y dile a tu madre que la saludo."}
+        ]
+    },
+    "encapuchado": {
+        "pasos": [
+            {"quien": "NARRACIÓN", "texto": "Elián ve a una persona extraña: va encapuchada y se queda quieta, mirándolo, un segundo. Cuando Elián parpadea, ya no está."},
+            {"quien": "ELIÁN", "texto": "Qué rara es la gente."}
+        ]
+    }
+}

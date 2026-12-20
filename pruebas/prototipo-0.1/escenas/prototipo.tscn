@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://rgj865fdnyd"]
+
+[ext_resource type="Script" uid="uid://c2mok6hnlo6rn" path="res://scripts/prototipo.gd" id="1"]
+
+[node name="Laboratorio01" type="Node3D"]
+script = ExtResource("1")
